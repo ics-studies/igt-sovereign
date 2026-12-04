@@ -8,7 +8,10 @@ Initial public reference release.
 - English manual;
 - five credible public-source samples passed.
 
-Founding institutional pilot: US$3,500 for one 45-day workflow and up to 10
-named reviewers, credited toward a later annual licence.
+Founding institutional pilot: one US$3,500 one-time payment for one 45-day
+standard pilot and up to 10 named reviewers. No subscription, seat, usage or
+separate MIT-Arbiter charge during the standard pilot. At the end, stop with no
+further obligation or request one written annual continuation quote. Renewal is
+never automatic.
 
 This is not investment, fiduciary, legal or regulatory advice.
