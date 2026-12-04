@@ -64,6 +64,9 @@ MIT-Arbiter charge. At the end, stop with no further obligation or request one
 annual continuation quote. See
 [Institutional pilot offer](INSTITUTIONAL_PILOT_OFFER.md).
 
+Start with one email, one fixed-scope confirmation and invoice, and one
+kickoff. No account setup or automatic charge is required.
+
 ## Product boundary
 
 IGT-Sovereign does not decide whether an investment is financially or morally
