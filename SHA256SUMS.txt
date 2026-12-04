@@ -1,0 +1,2 @@
+546e717b2fe53865857f5cdf7fb93c25e9b99c8f614d8bfafb9b298e06eb41c4  dist/ics_igt_sovereign-0.1.0-py3-none-any.whl
+4d6ad3e024cd96aa1adf2d3f3afd545f11b65f814b2161b34d15f8dcc9d50682  docs/manual-en.pdf
