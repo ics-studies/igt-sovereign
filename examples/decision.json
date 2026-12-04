@@ -1,0 +1,54 @@
+{
+  "institution_id": "calpers",
+  "decision_id": "igt-calpers-policies-2026",
+  "title": "Public governance review of CalPERS investment policies",
+  "decision_date": "2026-12-04",
+  "decision_summary": "Normalize the published investment-policy framework into a reviewable long-horizon governance record. This is a product test record, not a CalPERS decision.",
+  "beneficiary_scope": [
+    "current and future CalPERS members and beneficiaries"
+  ],
+  "generational_horizon_years": 50,
+  "evidence": [
+    {
+      "evidence_id": "calpers-policies-source",
+      "source_title": "CalPERS Investment Office Policies",
+      "source_uri": "https://www.calpers.ca.gov/investments/about-investment-office/policies",
+      "published_on": "2026-12-04",
+      "source_version": "captured-public-snapshot-2026-12-04",
+      "sha256": "688c6c9840aa9ed75d7df37c0e01efc38b868fad79dd7ab4809c08ffcd16544d",
+      "use_basis": "Public government governance page used as a public-source test sample",
+      "applicable_standard": "IGT-Sovereign decision-record review v0.1.0",
+      "grade": "E2",
+      "human_confirmed": false
+    }
+  ],
+  "assumptions": [
+    "The published policy framework is relevant to the normalized review scope."
+  ],
+  "uncertainties": [
+    "The public page does not expose every committee deliberation or implementation control."
+  ],
+  "capital_effects": {
+    "natural": "Long-horizon environmental exposure is relevant to beneficiary interests.",
+    "knowledge": "Policy knowledge is recorded and can be reviewed later.",
+    "possibility": "Periodic policy review can preserve future option space.",
+    "negative_entropy": "Operational and information burdens require continuing oversight."
+  },
+  "reversibility": {
+    "reversible": true,
+    "rollback_plan": null,
+    "exit_plan": null,
+    "compensation_route": null
+  },
+  "authority": {
+    "decision_owner": "CalPERS Board of Administration",
+    "revision_authority": "CalPERS Board of Administration",
+    "reviewer": "ICS public-document normalization reviewer",
+    "next_review_date": "2027-12-04"
+  },
+  "disclosures": [
+    "This normalized product record is not evidence of compliance or of an actual investment decision."
+  ],
+  "precedents": [],
+  "record_version": "0.1.0"
+}

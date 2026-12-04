@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ics-igt-sovereign"
+version = "0.1.0"
+description = "Intergenerational decision-governance evidence workbench"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Xue Zhi Xin (ICS-TEC)" }]
+dependencies = ["ics-cre-os==1.1.0"]
+
+[project.scripts]
+igt-sovereign = "ics_igt_sovereign.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
